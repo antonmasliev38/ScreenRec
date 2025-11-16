@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>ScreenRecorder</RootNamespace>
+    <AssemblyName>ScreenRecorder-cli</AssemblyName>
+    <TargetFramework>net472</TargetFramework>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>..\ScreenRecorder\Images\ScreenRecorder.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ScreenRecorder.Base\ScreenRecorder.Base.csproj" />
+    <ProjectReference Include="..\ScreenRecorder.Core\ScreenRecorder.Core.csproj" />
+    <ProjectReference Include="..\ScreenRecorder.Fakes\ScreenRecorder.Fakes.csproj" />
+    <ProjectReference Include="..\ScreenRecorder.FFmpeg\ScreenRecorder.FFmpeg.csproj" />
+    <ProjectReference Include="..\ScreenRecorder.Loc\ScreenRecorder.Loc.csproj" />
+    <ProjectReference Include="..\ScreenRecorder.MouseKeyHook\ScreenRecorder.MouseKeyHook.csproj" />
+    <ProjectReference Include="..\ScreenRecorder.SharpAvi\ScreenRecorder.SharpAvi.csproj" />
+    <ProjectReference Include="..\Screna\Screna.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\ScreenRecorder\Images\ScreenRecorder.ico">
+      <Link>ScreenRecorder.ico</Link>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CommandLineParser" Version="2.2.1" />
+  </ItemGroup>
+  <Import Project="../PostBuild.targets" />
+</Project>

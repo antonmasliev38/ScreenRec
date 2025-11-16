@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ScreenRecorder.Base\ScreenRecorder.Base.csproj" />
+    <ProjectReference Include="..\ScreenRecorder.Loc\ScreenRecorder.Loc.csproj" />
+  </ItemGroup>
+</Project>

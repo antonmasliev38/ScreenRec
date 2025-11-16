@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:ScreenRecorder="clr-namespace:ScreenRecorder">
+    <ScreenRecorder:StateToRecordButtonGeometryConverter x:Key="StateToRecordButtonGeometryConverter"/>
+    <ScreenRecorder:StateToTaskbarOverlayConverter x:Key="StateToTaskbarOverlayConverter"/>
+    <ScreenRecorder:NotRecordingConverter x:Key="NotRecordingConverter"/>
+    <ScreenRecorder:NotNullConverter x:Key="NotNullConverter"/>
+    <ScreenRecorder:NegatingConverter x:Key="NegatingConverter"/>
+    <ScreenRecorder:StateToTrayIconSourceConverter x:Key="StateToTrayIconSourceConverter"/>
+    <ScreenRecorder:DrawingToWpfColorConverter x:Key="WpfColorConverter"/>
+    <ScreenRecorder:InkToolToIconConverter x:Key="InkToolToIconConverter"/>
+    <ScreenRecorder:TimeSpanToSecondsConverter x:Key="TimeSpanToSecondsConverter"/>
+    <ScreenRecorder:SecondsToTimeSpanConverter x:Key="SecondsToTimeSpanConverter"/>
+    <ScreenRecorder:IsPlayingToButtonStyleConverter x:Key="IsPlayingToButtonStyleConverter"/>
+    <ScreenRecorder:IntegralTimeSpanConverter x:Key="IntegralTimeSpanConverter"/>
+    <ScreenRecorder:GetTypeConverter x:Key="GetTypeConverter"/>
+    <ScreenRecorder:StaticResourceConverter x:Key="StaticResourceConverter"/>
+    <ScreenRecorder:IsLessThanConverter x:Key="IsLessThanConverter"/>
+    <ScreenRecorder:LanguageConverter x:Key="LanguageConverter"/>
+    <BooleanToVisibilityConverter x:Key="BoolToVisibilityConverter"/>
+</ResourceDictionary>
